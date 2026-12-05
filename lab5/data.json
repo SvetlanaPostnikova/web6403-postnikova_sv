@@ -1,0 +1,33 @@
+{
+    "/orders": {
+        "post": {
+            "message": "Сервер принял заявку."
+        }
+    },
+    "/links": {
+        "get": {
+            "data": [
+                {
+                    "title": "Оформление заказа",
+                    "description": "Как сделать заказ",
+                    "url": "https://t.me/beadsforyou_tg/370"
+                },
+                {
+                    "title": "Отзывы",
+                    "description": "Что говорят покупатели",
+                    "url": "https://t.me/beadsforyou_reviews/3"
+                },
+                {
+                    "title": "Подарочные карты",
+                    "description": "Подарить украшение",
+                    "url": "https://t.me/beadsforyou_tg/922"
+                },
+                {
+                    "title": "Поиск изделий",
+                    "description": "Помощь с выбором украшения",
+                    "url": "https://t.me/beadsforyou_tg/480"
+                }
+            ]
+        }
+    }
+}
